@@ -1,0 +1,11 @@
+{
+  "name": "at1",
+  "author": "Borsoizin",
+  "pins": [
+    "VCC",
+    "GND",
+    "IN",
+    "OUT"
+  ],
+  "controls": []
+}
